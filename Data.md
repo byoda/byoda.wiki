@@ -1,4 +1,4 @@
-Services define what data they store in your data pod. The definition of the data uses the [JSON-LD](https://json-ld.org/) format. The data schema of [schema.org](https://schema.org/). Support for additional data schema definitions can be considered.
+Services define what data they store in your data pod. The definition of the data uses the [JSON-LD](https://json-ld.org/) format. The data schema of [schema.org](https://schema.org/) are used. Support for additional data schema definitions can be considered.
 
 ## Data categories
 Data can be roughly categorized in 4 groups:
