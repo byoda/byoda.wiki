@@ -1,0 +1,19 @@
+BYODA uses a massively distributed architecture to accomplish its goals. Initially, the BYODA architecture consists of the components described below but it is likely that additional components will be added later on during the development of the platform.
+
+## The network directory
+The network directory provides registration and service discovery functionality so that the various actors in the network can find each other. It acts as issuing certificate authority for the network and manages DNS hosting records.
+
+## The data pod
+This is an application and storage server that securely stores your data and makes it available to services per the contract that you have agreed to with these services. Each person has their own pod, secured with their own credentials and only with those credentials you get unrestricted access to the data stored in the pod. The data stored in the pod is encrypted and can only be decrypted with the security keys that were used to encrypted the data.
+
+Most pods will be running in the public cloud so that services can access the data 24x7 although some users may decide to run the pod in their home network. You can backup your pod to backup media so that if the data gets lost, the backup together with the protection keys can be used to restore the pod. Pods register themselves with the network directory so that services can find them.
+
+The application stack on pods in not prescribed. The BYODA project will implement a reference pod but alternative implementations are encouraged. 
+
+## The algorithm pod
+This is an application you run either on your computer or on a device in your home network or on a public cloud. It has full access to your data and select access to data of other users, depending on which services you are a member of and what the data contracts of those services specify. With this data it can recommend content to you. You decide which algorithm gets executed in your pod.
+
+## Services and their application servers
+Each service specifies a data contract that lists which of your data it can access and what data it stores on your data pod. Services can call APIs on your pod, authenticate themselves and collect data from your pod or store data in your pod as defined by the data contract. Service may operate content servers that store user-generated content and track how many people have accessed, liked, consumed etc. that content but this tracking must be anonymized. 
+
+At this time, services may not store data about relations between people or between people and assets. Such data must only be stored in data pods. To allow network discovery such as finding friends-of-friends, the data contract can specify that a service may perform an API call your pod that causes your pod to call APIs of data pods pods of persons that you have a social network relation with. 
