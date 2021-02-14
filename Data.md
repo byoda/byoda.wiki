@@ -1,0 +1,5 @@
+Data can be roughly categorized in 4 classes:
+- Profile data: your account identifier, your first name, your nickname, your address etc. Note that you are able to specify different values for profile data for different services so you can have 'alternate' profiles
+- Network data: your relations with other persons or 'assets', such a videos, posts, pictures etc. Relations can be things like 'like', 'watched', 'is_family_member', 'is_colleague_of', 'is_friend_of' etc.
+- Content data: videos, messages, posts, pictures etc. While services may store content on their own infrastructure, access to this content must be enforced as specified in the data contract.
+- Event data: data that documents actions that you took: you liked a picture, you updated your nickname. This event records contain a number of universal fields such as date/time, action, target person or asset but a service may also add additional custom fields to event data. All fields in the event data must have descriptions of that data that is meaningful to people without requiring specific or detailed knowledge of the service that define those fields
