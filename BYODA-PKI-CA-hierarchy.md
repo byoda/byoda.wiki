@@ -1,5 +1,5 @@
 Each BYODA network operates a distributed CA infrastructure with certificates following [IETF RFC 5280](https://tools.ietf.org/rfc/rfc5280.txt). 
-This RFC defines the CommonName field as an UTF-8 string of no more than 64 bytes.
+This RFC defines in Appendix A the CommonName field as an UTF-8 string of no more than 64 bytes.
 
 Owner|CA|CommonName|Signed By CA|Signs CSRs of|CSR Validation
 ----|----|----|----|----|-----
@@ -13,11 +13,11 @@ account|(N/A)|[network]-[account_id]|Account Issuing CA|(N/A)|(N/A)
 account|(N/A)|[network]-[service_id]-[membership_id]|Service [service] Membership Issuing CA|(N/A)|(N/A)
 
 
-- The network name must not exceed 12 UTF-8 bytes
-- The service name must not exceed 12 UTF-8 bytes
-- The service_id must be a number between between POWER(2,32) AND POWER(2,64)-1
+- The network name must not exceed 12 UTF-8 bytes and must not include a dash ('-').
+- The service name must not exceed 12 UTF-8 bytes and must not include a dash ('-').
+- The service_id must be a number between between POWER(2,32) AND POWER(2,64)-1 and is included in the CommonName in decimal notation
 - The account_id is an UUID4 in textual representation, ie. 'a16ab420-5c66-412a-a894-b21d6ae1210c'
-- The membership_id is an UUID4 in textual representation and a person may chose to have this membership_id match their account_id
+- The membership_id is an UUID4 in textual representation and a person may chose to have this membership_id match their account_id after considering the privacy implications.
 - UUID4s are defined in [IETF RFC 4122](https://tools.ietf.org/html/rfc4122)
 
 BYODA uses RSA keys of 3072 bits and signs CSRs with SHA256.
