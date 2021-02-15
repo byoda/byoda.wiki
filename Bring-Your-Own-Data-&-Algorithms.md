@@ -2,7 +2,7 @@ Welcome to the BYODA wiki! BYODA stands for Bring Your Own Data and Algorithms a
 
 For more information on the goals, read the [manifest](https://github.com/StevenHessing/byoda/wiki/BYODA-manifest)
 
-Review the [architecture](https://github.com/StevenHessing/byoda/wiki/Architecture)to understand what all the various bits are and how they work together
+Review the [architecture](https://github.com/StevenHessing/byoda/wiki/Architecture) to understand what all the various bits are and how they work together
 
 Security is paramount for the protection of your data. As it is a big subject, the information is covered in several pages:
 * PKI security for authorization and authentication
