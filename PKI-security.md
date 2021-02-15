@@ -1,0 +1,24 @@
+Each BYODA network operates a distributed CA infrastructure with certificates following [IETF RFC 5280](https://tools.ietf.org/rfc/rfc5280.txt). This RFC defines the CommonName field as an UTF-8 string of no more than 64 bytes.
+
+Owner|CA|CommonName|Signed By CA|Signs CSRs of|CSR Validation
+----|----|----|----|----|-----
+network|network root CA|[network]|(self)|Account Issuing CA, Service Issuing CA|(N/A)
+network|Account Issuing CA|[network]-accounts|network root CA|accounts|account_id is UUID4 and unique
+network|Service Issuing CA|[network]-services|network root CA|services|service_id within range and unique
+service|Service [service] Issuing CA|[network]-[service]-[service_id]-issuing|Service Issuing CA|Service cert, Service Membership Issuing CA|(N/A)
+service|Service [service] Membership Issuing CA|[network]-[service_id]-member-issuing|account membership|Membership_id is an UUID4 and unique|
+service|(N/A)|[network]-[service]-[service-id]|Service [service] Issuing CA|(N/A)|(N/A)
+account|(N/A)|[network]-[account_id]|Account Issuing CA|(N/A)|(N/A)
+account|(N/A)|[network]-[service_id]-[membership_id]|Service [service] Membership Issuing CA|(N/A)|(N/A)
+
+
+- The network name must not exceed 12 UTF-8 bytes
+- The service name must not exceed 12 UTF-8 bytes
+- The service_id must be a number between between POWER(2,32) AND POWER(2,64)-1
+- The account_id is an UUID4 in textual representation, ie. 'a16ab420-5c66-412a-a894-b21d6ae1210c'
+- The membership_id is an UUID4 in textual representation and a person may chose to have this membership_id match their account_id
+- UUID4s are defined in [IETF RFC 4122](https://tools.ietf.org/html/rfc4122)
+
+The private keys of the 'network root CA' and the 'Service [service] Issuing CA' should be stored securely, preferably off-line & air-gapped.
+
+The webserver receiving requests in the data pod also a signed TLS certificate. This is described in the Transport Security page
