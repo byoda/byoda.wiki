@@ -1,5 +1,3 @@
-# BYODA CA hierarchy
-
 Each BYODA network operates a distributed CA infrastructure with certificates following [IETF RFC 5280](https://tools.ietf.org/rfc/rfc5280.txt). 
 This RFC defines the CommonName field as an UTF-8 string of no more than 64 bytes.
 
@@ -21,6 +19,8 @@ account|(N/A)|[network]-[service_id]-[membership_id]|Service [service] Membershi
 - The account_id is an UUID4 in textual representation, ie. 'a16ab420-5c66-412a-a894-b21d6ae1210c'
 - The membership_id is an UUID4 in textual representation and a person may chose to have this membership_id match their account_id
 - UUID4s are defined in [IETF RFC 4122](https://tools.ietf.org/html/rfc4122)
+
+BYODA uses RSA keys of 3072 bits and signs CSRs with SHA256.
 
 The private keys of the 'network root CA' and the 'Service [service] Issuing CA' should be stored securely, preferably off-line & air-gapped.
 
