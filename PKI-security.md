@@ -1,4 +1,7 @@
-Each BYODA network operates a distributed CA infrastructure with certificates following [IETF RFC 5280](https://tools.ietf.org/rfc/rfc5280.txt). This RFC defines the CommonName field as an UTF-8 string of no more than 64 bytes.
+# BYODA CA hierarchy
+
+Each BYODA network operates a distributed CA infrastructure with certificates following [IETF RFC 5280](https://tools.ietf.org/rfc/rfc5280.txt). 
+This RFC defines the CommonName field as an UTF-8 string of no more than 64 bytes.
 
 Owner|CA|CommonName|Signed By CA|Signs CSRs of|CSR Validation
 ----|----|----|----|----|-----
