@@ -7,4 +7,8 @@ Byoda will use the following standards:
 
 The client-server bits of [ActivityPub](https://www.w3.org/TR/activitypub/) look like something that can be leveraged. The federation part may not be needed a services and the pods of its members are one big federated system already.
 
+Schemas from [schema.org](https://schema.org/) will be used extensively.
+
+[ActivityStreams](https://www.w3.org/TR/activitystreams-core/) may provide a data schemas for actions.
+
 The [Solid project](https://solidproject.org/) has done a lot of work on the de-centralized web and BYODA should leverage their work wherever possible
