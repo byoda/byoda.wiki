@@ -1,8 +1,10 @@
-Welcome to the BYODA wiki! BYODA stands for Bring Your Own Data and Algorithms and intends to redesign the technical implementation of social media services.
+Welcome to the BYODA wiki! BYODA stands for Bring Your Own Data and Algorithms and intends to redesign the technical implementation of social media services to make people the customers of these services instead of being the product that the service sells to advertisers.
 
 For more information on the goals, read the [manifest](https://github.com/StevenHessing/byoda/wiki/BYODA-manifest)
 
-Review the [architecture](https://github.com/StevenHessing/byoda/wiki/Architecture) to understand what all the various bits are and how they work together
+Byoda is committed to be open and transparent. The reference implementation will be open-source and leverage open standards. The APIs of the network are documented. 
+
+Review the [architecture](https://github.com/StevenHessing/byoda/wiki/Architecture) to understand what all the various bits are and how they work together.
 
 Security is paramount for the protection of your data. As it is a big subject, the information is covered in several pages:
 * [PKI setup](https://github.com/StevenHessing/byoda/wiki/PKI-CA-hierarchy) for authorization and authentication
@@ -10,4 +12,4 @@ Security is paramount for the protection of your data. As it is a big subject, t
 * Encryption for [data storage](https://github.com/StevenHessing/byoda/wiki/Encrypted-data-storage-at-rest)
 * [Data access](https://github.com/StevenHessing/byoda/wiki/Data-security) control
 
-Social media services consists of members and their data. Byoda services each specify their own data models and the access they will have to the data stored according to that model in the data pods. JSON-LD will be used to describe the data model of a service, augmented with constructs to describe the access restrictions for that data.
+Social media services consists of members and their data. Services each specify their own data model and the access they will have to the data stored in the data pods according to that model. This will be documented in data contracts that the services publish. People can review the data contract of a service and based on that decide whether they want to become a member of the service or not. 
