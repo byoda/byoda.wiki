@@ -10,3 +10,4 @@ Security is paramount for the protection of your data. As it is a big subject, t
 * Encryption for [data storage](https://github.com/StevenHessing/byoda/wiki/Encrypted-data-storage-at-rest)
 * [Data access](https://github.com/StevenHessing/byoda/wiki/Data-security) control
 
+Social media services consists of members and their data. Byoda services each specify their own data models and the access they will have to the data stored according to that model in the data pods. JSON-LD will be used to describe the data model of a service, augmented with constructs to describe the access restrictions for that data.
