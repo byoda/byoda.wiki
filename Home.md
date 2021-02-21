@@ -6,7 +6,7 @@ Review the [architecture](https://github.com/StevenHessing/byoda/wiki/Architectu
 
 Security is paramount for the protection of your data. As it is a big subject, the information is covered in several pages:
 * [PKI setup](https://github.com/StevenHessing/byoda/wiki/PKI-CA-hierarchy) for authorization and authentication
-* Data transport security
+* [Data transport](https://github.com/StevenHessing/byoda/wiki/Data-transport-security-and-privacy) security
 * Encryption for data storage
 * data access control
 
