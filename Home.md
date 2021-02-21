@@ -8,5 +8,5 @@ Security is paramount for the protection of your data. As it is a big subject, t
 * [PKI setup](https://github.com/StevenHessing/byoda/wiki/PKI-CA-hierarchy) for authorization and authentication
 * [Data transport](https://github.com/StevenHessing/byoda/wiki/Data-transport-security-and-privacy) security
 * Encryption for [data storage](https://github.com/StevenHessing/byoda/wiki/Encrypted-data-storage-at-rest)
-* Data access control
+* [Data access](https://github.com/StevenHessing/byoda/wiki/Data) control
 
