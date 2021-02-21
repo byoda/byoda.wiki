@@ -1,1 +1,3 @@
-TODO
+The primary means of securing data between pods and services is TLS, just as it is for the web. Data pods will have certificates and keys from Let's Encrypt so that any party connecting to the data pod can verify that it is indeed communicating with the data pod.
+
+It is possible that network flows will be allowed in the future where TLS traffic is decrypted by proxies or load-balancers. In such scenarios, the data will be encrypted with the public key of the requesting party so that only the requesting party will be able to decrypt the traffic.
