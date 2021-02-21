@@ -10,7 +10,6 @@ account|(N/A)|[account_id].accounts.[network]|Account Issuing CA|(N/A)|(N/A)
 account|(N/A)|[membership_id]_[service_id].members.[network]|Service [service] Membership Issuing CA|(N/A)|(N/A)
 
 Each BYODA network operates a distributed CA infrastructure with certificates following [IETF RFC 5280](https://tools.ietf.org/rfc/rfc5280.txt). 
-This RFC defines in Appendix A the CommonName field as an UTF-8 string of no more than 64 bytes. 
 BYODA uses RSA keys of 3072 bits or longer for CAs and signs CSRs with SHA256. Accounts and services use RSA keys of 2048 bits or longer
 
 The private keys of the 'network root CA' and the 'Service [service] Issuing CA' should be stored securely, preferably off-line & air-gapped.
