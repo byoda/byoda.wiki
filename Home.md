@@ -2,7 +2,7 @@ Welcome to the BYODA wiki! BYODA stands for _**Bring Your Own Data and Algorithm
 
 For more information on the goals, read the [manifest](https://github.com/StevenHessing/byoda/wiki/BYODA-manifest)
 
-Byoda is committed to be open and transparent. The reference implementation will be open-source and leverage open standards. The APIs of the network are documented. 
+Byoda is committed to be open and transparent. The reference implementation will be open-source and leverage [open standards](https://github.com/StevenHessing/byoda/wiki/Standards). The APIs of the network are documented. 
 
 Review the [architecture](https://github.com/StevenHessing/byoda/wiki/Architecture) to understand what all the various bits are and how they work together.
 
