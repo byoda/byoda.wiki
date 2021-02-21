@@ -1,3 +1,5 @@
-The primary means of securing data between pods and services is TLS, just as it is for the web. Data pods will have certificates and keys from Let's Encrypt so that any party connecting to the data pod can verify that it is indeed communicating with the data pod.
+The primary means of securing data between pods and services is TLS, just as it is for the web. TLS certificates from Let's Encrypt will be used for secured communication from web browsers or apps to the data pod.
+
+For service-to-pod and intra-pod communication, the root CA of a BYODA network will be used as the trusted CA. To maximize privacy, data pods will generate a TLS certificate for each membership of a service. Using Let's Encrypt for those certificates would likely cause to much load on the infrastructure of Let's Encrypt.
 
 It is possible that network flows will be allowed in the future where TLS traffic is decrypted by proxies or load-balancers. In such scenarios, the data will be encrypted with the public key of the requesting party so that only the requesting party will be able to decrypt the traffic.
