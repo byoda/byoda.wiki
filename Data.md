@@ -7,14 +7,16 @@ Data can be roughly categorized in 4 groups:
 - Content data: videos, messages, posts, pictures etc. While services may store content on their own infrastructure, access to this content must be enforced as specified in the data contract. When services store content on their own infrastructure, they must not store any data, (ie. 'likes') that might be traceable back to any person whose actions may have generated that data. Such data should be stored in the event data of the data pod of that person.
 - Event data: data that documents actions that you took: you liked a picture, you updated your nickname. This event records contain a number of universal fields such as date/time, action, target person or asset but a service may also add additional custom fields to event data. All fields in the event data must have descriptions of that data that is meaningful to people without requiring specific or detailed knowledge of the service that define those fields
 
-## Data Storage
-One of the primary goals for the data contract of any service must be to limit access to data and minimize storing of profile and network data of members on systems of the service to the maximum extent while still being able to deliver useful features. It is difficult to establish clear rules up front so to start, no central data storage is allowed except for:
-* a search engine for profile data, such as first and last name, email address, phone number, employer or school, etc. 
-* user=generated content, such as posts, videos, etc.
+## Storing data centrally
+One of the primary goals for the data contract of any service must be to limit access to data to the maximum extent and minimize storing of profile, network and event data of members on systems of the service  while still being able to deliver useful features. It is difficult to establish clear rules up front so to start, no central data storage is allowed except for:
+* a search engine hosted by the service for profile data, such as first and last name, email address, phone number, employer or school, etc. 
+* user-generated content, such as posts, pictures, videos, etc.
 * data required to be stored centrally by the service because of regulations
-Use cases will be documented to provide functionality that is similar to the most basic capabilities of well-known social media services such as Facebook, TikTok, LinkedIn, Youtube and StackExchange to study what centralized data collection must be allowed.
+We will create case studies to investigate what centralized data collection must be permitted to provide some of the basic capabilities of well-known social media services such as Facebook, TikTok, LinkedIn, Youtube and StackExchange.
 
-One feature that requires centralized storage is search; services are permitted to specify data fields that will be included in a centralized search engine and store references for that data back to the pod of the member_id. Other than search, the collected data must not be used for any other purpose. Accessing the data to which the search engine references must be from the data pod originating the data.
+As listed above, one feature that requires centralized storage is search; services are permitted to specify data fields that will be included in a centralized search engine and store references for that data back to the pod of the member_id. Other than search, the collected data must not be used for any other purpose. Accessing the data to which the search engine references must be from the data pod originating the data.
+
+User-generated content can be stored either in the data pod or in infrastructure managed by the service. Various metadata (i.e. tags) and counters for things like 'likes' or 'flagged' need to be maintained to provide data to the algorithms that suggest content to users. Similarly, services may need such data to manage content on their service.
 
 ## Data Caching
 The data contract may specify that caching of certain data is allowed by the service in order, how long cached data may be used before it expires and in which cases stale content may be used. The data cache must only used to speed up access to a limited set of data. The data must always originate from data pods and a service may not modify the content in the cache. Stale content must not be used if a connection to the data pod can not be established. Services must not pre-load cache-able data from data pods, they should only request data from data pods at the time when the data is needed
