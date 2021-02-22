@@ -1,4 +1,4 @@
-Welcome to the BYODA wiki! BYODA stands for _**Bring Your Own Data and Algorithms**_ and intends to redesign the technical implementation of social media services to make people the customers of these services instead of being the product that the service sells to advertisers.
+Welcome to the BYODA wiki! BYODA stands for _**Bring Your Own Data and Algorithms**_ and intends to redesign the technical implementation of social media services to make _**people **_the customers of these services instead of being the product that the service sells to advertisers.
 
 For more information on the goals, read the [manifest](https://github.com/StevenHessing/byoda/wiki/BYODA-manifest)
 
