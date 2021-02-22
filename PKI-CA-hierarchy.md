@@ -3,8 +3,8 @@ Owner|CA|CommonName|Signed By CA|Signs CSRs of|CSR Validation
 network|network root CA|root-ca.[network]|(self)|Account Issuing CA, Service Issuing CA|(N/A)
 network|Account Issuing CA|accounts-ca.[network]|network root CA|account certs|account_id is UUID4 and unique
 network|Service Issuing CA|services-ca.[network]|network root CA|service certs|service_id within range and unique
-service|Service [service] Issuing CA|ca-[service_id].services.[network]|Service Issuing CA|Service cert, Service Membership Issuing CA|(N/A)
-service|Service [service] Membership Issuing CA|members-ca-[service_id].services.[network]|Service [service] Issuing CA|membership cert|Membership_id is an UUID4 and unique
+service|Service [service] Issuing CA|ca-[service_id].service.[network]|Service Issuing CA|Service cert, Service Membership Issuing CA|(N/A)
+service|Service [service] Membership Issuing CA|members-ca-[service_id].service.[network]|Service [service] Issuing CA|membership cert|Membership_id is an UUID4 and unique
 service|(N/A)|[service-id].service.[network]|Service [service] Issuing CA|(N/A)|(N/A)
 account|(N/A)|[account_id].account.[network]|Account Issuing CA|(N/A)|(N/A)
 account|(N/A)|[membership_id]_[service_id].member.[network]|Service [service] Membership Issuing CA|(N/A)|(N/A)
