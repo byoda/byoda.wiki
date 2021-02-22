@@ -5,9 +5,9 @@ network|Account Issuing CA|accounts-ca.[network]|network root CA|account certs|a
 network|Service Issuing CA|service-ca.[network]|network root CA|service certs|service_id within range and unique
 service|Service [service] Issuing CA|ca-[service_id].services.[network]|Service Issuing CA|Service cert, Service Membership Issuing CA|(N/A)
 service|Service [service] Membership Issuing CA|members-ca-[service_id].services.[network]|Service [service] Issuing CA|membership cert|Membership_id is an UUID4 and unique
-service|(N/A)|[service-id].services.[network]|Service [service] Issuing CA|(N/A)|(N/A)
-account|(N/A)|[account_id].accounts.[network]|Account Issuing CA|(N/A)|(N/A)
-account|(N/A)|[membership_id]_[service_id].members.[network]|Service [service] Membership Issuing CA|(N/A)|(N/A)
+service|(N/A)|[service-id].service.[network]|Service [service] Issuing CA|(N/A)|(N/A)
+account|(N/A)|[account_id].account.[network]|Account Issuing CA|(N/A)|(N/A)
+account|(N/A)|[membership_id]_[service_id].member.[network]|Service [service] Membership Issuing CA|(N/A)|(N/A)
 
 Each BYODA network operates a distributed CA infrastructure with certificates following [IETF RFC 5280](https://tools.ietf.org/rfc/rfc5280.txt). 
 BYODA uses RSA keys of 3072 bits or longer for CAs and signs CSRs with SHA256. Accounts and services use RSA keys of 2048 bits or longer
