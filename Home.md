@@ -1,8 +1,10 @@
-Welcome to the BYODA wiki! BYODA stands for _**Bring Your Own Data and Algorithms**_ and intends to redesign the technical implementation of social media services to make _**people**_ the customers of these services instead of being the product that the service sells to advertisers.
+Welcome to the BYODA wiki! BYODA stands for _**Bring Your Own Data and Algorithms**_ and intends to redesign how social media services are implemented. The redesign should make _**people**_ the customers of these services instead of being the product that the service sells to advertisers.
 
 For more information on the goals, read the [manifest](https://github.com/StevenHessing/byoda/wiki/BYODA-manifest)
 
-Byoda is committed to be open and transparent. The reference implementation will be open-source and leverage [open standards](https://github.com/StevenHessing/byoda/wiki/Standards). The APIs of the network are documented. 
+Byoda is committed to be open and transparent. The reference implementation will be open-source and leverage [open standards](https://github.com/StevenHessing/byoda/wiki/Standards). The APIs of the network are documented so that anyone can implement them. 
+
+While the project will host the byoda.net network, anyone can start their own network and anybody can launch a service on the byoda.net network (subject to certain terms and conditions to prevent abuse, illegal activity etc). Similarly, a reference implementation of the data pod will be provided but anyone can either create their own data pod implementation, extend the reference implementation or implement the functionality in their existing personal cloud solution.
 
 Review the [architecture](https://github.com/StevenHessing/byoda/wiki/Architecture) to understand what all the various bits are and how they work together.
 
