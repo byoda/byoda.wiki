@@ -10,7 +10,7 @@ Byoda is committed to be open and transparent. The reference implementation will
 Everyone will be able to:
 * start their own network 
 * launch a service on the byoda.net network (subject to certain terms and conditions to prevent abuse, illegal activity and the like).
-* create their own pod or modify the reference pod
+* modify the reference implementation of the pod, create their own implementation of the pod or embed the functionality in their existing personal cloud solution
 
 Security is paramount for the protection of the data in your pod. As it is a big subject, the information is covered in several pages:
 * [PKI setup](https://github.com/StevenHessing/byoda/wiki/PKI-CA-hierarchy) for authorization and authentication
