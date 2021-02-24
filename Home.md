@@ -5,7 +5,7 @@ Review the [architecture](https://github.com/StevenHessing/byoda/wiki/Architectu
 
 Byoda is committed to be open and transparent. The reference implementation will be open-source and leverage open standards. The APIs of the network are documented so that anyone can implement them. The project will:
 * Deliver reference implementations for the directory server, the pod and a service
-* Host the 'byoda.net' network and the 'services 'default' and 'addressbook' and will operate these on a non-profit basis
+* Host the 'byoda.net' network and the services 'default' and 'addressbook' and will operate these on a non-profit basis
 
 Everyone will be able to:
 * start their own network 
