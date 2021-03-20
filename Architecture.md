@@ -11,7 +11,7 @@ Most pods will be running in the public cloud so that services can access the da
 The application stack on pods in not prescribed. The BYODA project will implement a reference pod but alternative implementations are encouraged. 
 
 ## The algorithm pod
-This is an application you run either on your computer or on a device in your home network or on a public cloud. It has full access to your data and select access to data of other users, depending on which services you are a member of and what the data contracts of those services specify. With this data it can recommend content to you. You decide which algorithm gets executed in your pod.
+This is an application you run either on your computer, on a device in your home network or on a public cloud. It has full access to your data and select access to data of other users, depending on which services you are a member of and what the data contracts of those services specify. With this data it can recommend content to you. You decide which algorithm gets executed in your pod.
 
 ## Services and their servers
 Each service specifies a data contract that lists which of your data it can access and what data it stores on your data pod. Services can call APIs on your pod, authenticate themselves and collect data from your pod or store data in your pod as defined by the data contract. Service may operate content servers that store user-generated content and track how many people have accessed, liked, consumed etc. that content but this tracking must be anonymized. 
