@@ -12,7 +12,8 @@ Pods may host additional functionalities such as mail or file servers but that w
 ## Cloud hosting
 
 A pod can be hosted in a public cloud or on a device in the home of the person. When the pod is hosted in the public cloud, it will consist of a k8s pod and object storage. The k8s pod hosts the APIs, the web interface and the algorithms while all data persistence will be implemented through the object storage. The goal is to have both the major clouds supported as well as smaller hosters through a storage abstraction layer in the Byoda software stack. 
-The initial implementation of the pod will target running the pod on a provisioned VM to keep costs down as public clouds support shared-core VMs but not yet shared-core pods. The initial implementation will target the Azure cloud. To unify terminology across clouds, we will refer to Azure 'B' SKUs as shared core SKUs and Azure storage accounts as buckets.
+The initial implementation of the pod will target running the pod on a provisioned VM to keep costs down as public clouds support shared-core VMs but not yet shared-core pods. 
+The initial implementation will target the Azure cloud. To unify terminology across clouds, we will refer to Azure 'B' SKUs as shared-core SKUs and Azure storage accounts as buckets.
 
 ## Bootstrapping the pod
 
