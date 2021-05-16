@@ -1,6 +1,6 @@
 In order of descending priority:
 1. The directory server
-2. API server in data pod on a VM on Azure
+2. API server in data pod on AWS Fargate
 3. Develop the 'default' service
    - this requires initial definition of data model but access to all data is restricted
 4. Develop the address book service
