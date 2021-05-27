@@ -38,5 +38,10 @@ There are two storage buckets, one for all public data and one for all other, pr
 Access to private storage bucket is restricted to the pod. The content in the private bucket can only be accessed by others via APIs on the pod server.
 The public storage bucket allows access by anonymous users with a URL to the specific content. Anonymous browsing of the public pod is not allowed. The pod will retrieve access logs for that publicly accessible content and generate event logs and counters to reflect that access.
 
-## Document storage
-The data specification of a service includes one or more data objects using [JSON Schema](https://json-schema.org/). This data is stored in a cloud document database. The document will be encrypted by the pod before it is stored in the database. The data specification also includes annotations on which fields in the document should be searchable. Indices will be maintained for those fields in the document database.
+## Database storage
+The data specification of a service includes one or more data objects using [JSON Schema](https://json-schema.org/). The data pod will support multiple backends for storing this data. Minimum requirements for the data backend are support for:
+* storage of JSON data
+* search indexes for specified fields in the json data
+* eventual data consistency
+At this time, there is no requirement for transactions, strong data consistency or high availability. The initial implementation will be storing json files under keys acting as 'folders' on storage buckets. The technology for searches and counters are being investigated.
+
