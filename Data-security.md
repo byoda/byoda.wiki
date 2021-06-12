@@ -11,7 +11,7 @@ Each network has a service called 'default' that each person must join to use th
 
 who|profile data|network data|content data|event data
 ---|---|---|---|---
-you|CR.U.D.R.A.|N/A|N/A|CR.U.D.R.A.
+you|CR.U.D.R.A.|N/A|CR.U.D.R.A.|CR.U.D.R.A.
 service|-|N/A|N/A|-
 relations|-|N/A|N/A|-
 members|-|N/A|N/A|-
