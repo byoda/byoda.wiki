@@ -1,4 +1,4 @@
-Services define what data they store in your data pod and data they collect centrally in their data contracts. The definition of the data uses the [JSON-LD](https://json-ld.org/) format. The data schema of [schema.org](https://schema.org/) are used. Support for additional sources for data schema definitions can be considered.
+Services define what data they store in your data pod and data they collect centrally in their data contracts. The definition of the data uses the [JSON-Schema](https://json-schema.org/) format. The data schema of [schema.org](https://schema.org/) are used as starting point for creating the JSON schema. Support for additional sources for data schema definitions can be considered.
 
 ## Data categories
 Data can be roughly categorized in 4 groups:
@@ -19,4 +19,11 @@ As listed above, one feature that requires centralized storage is search; servic
 User-generated content can be stored either in the data pod or in infrastructure managed by the service. Various metadata (i.e. tags) and counters for things like 'likes' or 'flagged' need to be maintained to provide data to the algorithms that suggest content to users. Similarly, services may need such data to manage content on their service.
 
 ## Data Caching
-The data contract may specify that caching of certain data is allowed by the service in order, how long cached data may be used before it expires and in which cases stale content may be used. The data cache must only used to speed up access to a limited set of data. The data must always originate from data pods and a service may not modify the content in the cache. Stale content must not be used if a connection to the data pod can not be established. Services must not pre-load cache-able data from data pods, they should only request data from data pods at the time when the data is needed
+The data contract may specify that caching of certain data is allowed by the service in order, how long cached data may be used before it expires and in which cases stale content may be used. The data cache must only used to speed up access to a limited set of data. The data must always originate from data pods and a service may not modify the content in the cache. Stale content must not be used if a connection to the data pod can not be established. Services must not prefetch cache-able data from data pods, they should only request data from data pods at the time when the data is needed
+
+## Data format
+The services on a network specify each their own data contract, describing what data they collect and store in the pods. This specification is provided using [JSON Schema](https://json-schema.org/). JSON Schema does not have a facility to control access to data fields so JSON Schema will be augmented with additional fields that define the access. 
+One challenge for the pod with the management of the data for services is that the data format is not known at the time of development of the code for the pod. The implementation of the reference pod will start of with supporting only simple data models stored as NoSQL documents in object storage and, as development progresses, will improve the support for more complex data models, potentially using more advanced storage technologies.
+
+## Data requests
+To provide maximum flexibility in accessing the different data models of each service, pods will support a [GraphQL](https://graphql.org/) endpoint where the services and other members of the service can submit their data requests. Each data query will be checked against the data contract in the JSON Schema of the service
