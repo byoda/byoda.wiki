@@ -1,3 +1,8 @@
+Byoda is a radical new social media platform. Radical because:
+Your data is stored on your own data pod. You fully control access to your data. 
+Everyone can deliver apps and services on the social media platform 
+The platform software is open source.
+
 Welcome to the BYODA wiki! BYODA stands for _**Bring Your Own Data and Algorithms**_ and intends to redesign how social media services are implemented. The redesign should make _**people**_ the customers of these services instead of being the product that the service sells to advertisers. For more information on the goals, read the [manifest](https://github.com/StevenHessing/byoda/wiki/BYODA-manifest).
 
 There are three mailing lists for this project:
