@@ -22,8 +22,27 @@ User-generated content can be stored either in the data pod or in infrastructure
 The data contract may specify that caching of certain data is allowed by the service in order, how long cached data may be used before it expires and in which cases stale content may be used. The data cache must only used to speed up access to a limited set of data. The data must always originate from data pods and a service may not modify the content in the cache. Stale content must not be used if a connection to the data pod can not be established. Services must not prefetch cache-able data from data pods, they should only request data from data pods at the time when the data is needed
 
 ## Data format
-The services on a network specify each their own data contract, describing what data they collect and store in the pods. This specification is provided using [JSON Schema](https://json-schema.org/). JSON Schema does not have a facility to control access to data fields so JSON Schema will be augmented with additional fields that define the access. 
-One challenge for the pod with the management of the data for services is that the data format is not known at the time of development of the code for the pod. The implementation of the reference pod will start of with supporting only simple data models stored as NoSQL documents in object storage and, as development progresses, will improve the support for more complex data models, potentially using more advanced storage technologies.
+The services on a network specify each their own data contract, describing what data they collect and store in the pods. This specification is provided using [JSON Schema](https://json-schema.org/). JSON Schema does not have a facility to control access to data fields so JSON Schema will be augmented with additional fields that define the access, see the section on data access control below.
+One challenge for the pod with the management of the data for services is that the data format is not known at the time of development of the code for the pod. The implementation of the reference pod will start off with supporting only simple data models stored as NoSQL documents in object storage and, as development progresses, will improve the support for more complex data models, potentially using more advanced storage technologies.
+For practical implementation reasons, names of objects in the JSON Schema are not permitted to end in 'Byoda' or match any of the following terms:
+- Query
+- ObjectType
+- Mutation
+- Schema
+- Field
+- String
+- Boolean
+- Int
 
 ## Data requests
-To provide maximum flexibility in accessing the different data models of each service, pods will support a [GraphQL](https://graphql.org/) endpoint where the services and other members of the service can submit their data requests. Each data query will be checked against the data contract in the JSON Schema of the service
+To provide maximum flexibility in accessing the different data models of each service, pods will support a [GraphQL](https://graphql.org/) endpoint where the services and other members of the service can submit their data requests. Each data query will be checked against the data contract in the JSON Schema of the service. 
+
+## Data access control
+Each object in the JSON Schema can have access control defined. No access to the value of the object is allowed unless an access control property allows the access. Access is specified per entity type: Member, Service, Network. For now, the Network access types allow access to another member of the service with which the membership of the pod owner has a direct relation with, regardless of the type of relation. In the future, access will support limiting to certain relation types and allow the maximum distance of the relation instead of the current distance of 1. The access controls are:
+- create
+- read: allows reading the data but does not allow persisting the data
+- update
+- delete
+- append
+- cache: in the future specifying an expiration of the cached objects will be supported)
+
