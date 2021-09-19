@@ -1,8 +1,9 @@
 ## Functionality
 
-The data pod is the component on which the data of a person is stored. The data pod hosts 4 functionalities:
+The data pod is the component on which the data of a person is stored. The data pod hosts 5 functionalities:
 - Secure storage of personal data
-- Host APIs for managing and leveraging the data
+- Host REST APIs for managing the account 
+- Host GraphQL APIs for managing and leveraging the data
 - Serving a web interface so a person can manage their data
 - Running algorithms to leverage the personal data and APIs of services and APIs of other pods.
   - When we refer to an algorithm pod, it is a pod with only this last functionality
@@ -42,7 +43,7 @@ The public storage bucket allows access by anonymous users with a URL to the spe
 ## Database storage
 The data specification of a service includes one or more data objects using [JSON Schema](https://json-schema.org/). The data pod will support multiple backends for storing this data. Minimum requirements for the data backend are support for:
 * storage of JSON data
-* search indexes for specified fields in the json data
+* search indexes for specified fields in the JSON data
 * eventual data consistency
-At this time, there is no requirement for transactions, strong data consistency or high availability. The initial implementation will be storing json files under keys acting as 'folders' on storage buckets. The technology for searches and counters is being investigated.
+At this time, there is no requirement for transactions, strong data consistency, or high availability. The initial implementation will be storing JSON files under keys acting as 'folders' on storage buckets. The technology for searches and counters is being investigated.
 
