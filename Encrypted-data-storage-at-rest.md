@@ -1,3 +1,3 @@
-As described in the [Data](https://github.com/StevenHessing/byoda/wiki/Data), data is categorized in profile, network, content and event data. Of these four, profile, network and event data is stored in encrypted form. The data is stored in JSON-LD format and the data for "@id" tag and all data fields are encrypted using [Fernet](https://github.com/fernet/spec/) symmetric encryption. For each service that you join, including the 'default' service that everybody joins, your data pod will generate a data-encryption secret and a self-signed service-data key pair (using RSA2048 or better) to encrypt/decrypt the data-encryption key.
+All data stored in your pod are encrypted. The encryption uses the Fernet algorithm using a shared key. The shared key is encrypted using RSA keys of 3072 bits.
 
-Content assets, such as posts, movies, pictures etc., are not stored in encrypted form. Access to these is solely managed based on access controls.
+Content such as videos, images, audio etc., are not stored in encrypted form. Access to these is solely managed based on access controls or the knowledge of the URL to the asset
