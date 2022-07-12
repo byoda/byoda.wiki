@@ -1,13 +1,8 @@
 In order of descending priority:
-1. The directory server
-2. API server in data pod on AWS Fargate
-3. Develop the 'default' service
-   - this requires initial definition of data model but access to all data is restricted
-4. Develop the address book service
-   - this requires definition of different levels access to subsets of data
-5. events logs and counters for actions in the pod
-6. hosting of algorithms
+1. Hosting video, audio, etc. in the pod and making it accessible using a certificate signed by Let's Encrypt
+2. Develop a demo web app for the 'Address Book' service
+3. hosting of algorithms
 
 Additionally, in parallel additional functionalities can be developed
-- support for additional clouds 
-- data pod on home device
+- Support for additional clouds 
+- Deploying the pod on a home server
