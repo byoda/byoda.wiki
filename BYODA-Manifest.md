@@ -6,7 +6,7 @@ The movie advocates regulatory oversight on the social media companies but it is
 
 It is not that the underlying technologies of social media are inherently at fault. Leveraging the connectivity provided by the Internet, they have enabled people to connect with each other in ways that previously were not even imaginable. It is the execution by the technology companies that has extracted too great a price from us and our society.
 
-To unravel the power that these companies have over us, we have to achieve three goals:
+To unravel the power that these companies have over us, we have to achieve four goals:
 ### 1. Your data belongs to you. 
 Instead of companies owning the data we provide to them, we should own our data and grant companies access to that data to provide services to us. We should be our own data broker. When we are our own data broker, the access to our data would be governed by a contract between us and the company providing us a service and this contract would be enforced by the technologies we use to store our own data. We would store our data securely in a public cloud so that we retain full control while allowing selected services access to our data as per the contract we agreed to.
 
